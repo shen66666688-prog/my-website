@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的个人主页</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/particles.js@2.0.3/dist/particles.min.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #F2F6FA;
+      color: #333333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #171924;
+      color: white;
+      padding: 1rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin-right: 1rem;
+    }
+    .hero-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem;
+    }
+    .profile-image {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 2rem;
+    }
+    .intro {
+      flex-grow: 1;
+    }
+    h1, h2 {
+      font-weight: bold;
+    }
+    .skills-card {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      padding: 2rem;
+      background-color: #FFFFFF;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .skill {
+      text-align: center;
+    }
+    .project-section {
+      padding: 2rem;
+      background-color: #FFFFFF;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .projects {
+      display: flex;
+      justify-content: space-around;
+      gap: 2rem;
+    }
+    .project-card {
+      width: 100%;
+      padding: 1rem;
+      border: 1px solid #EFEFF4;
+      border-radius: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <nav>
+    <a href="#">首页</a>
+      <a href="#">技能</a>
+      <a href="#">项目</a>
+      <a href="#">关于我</a>
+  </nav>
+  </header>
+  <section class="hero-section">
+    <div class="intro">
+      <h1>你好！我是一个现代科技风的个人主页</h1>
+      <p>欢迎来到我的世界，这里是我展示技能和项目的空间。</p>
+    </div>
+    <img src="https://via.placeholder.com/150" alt="头像" class="profile-image">
+  </section>
+  <section class="skills-card">
+    <div class="skill">
+      <h2>编程</h2>
+      <p>熟悉多种编程语言和框架，包括JavaScript, Python, Java等。</p>
+    </div>
+    <div class="skill">
+      <h2>设计</h2>
+      <p>擅长UI/UX设计，能够创造用户友好的界面和体验。</p>
+    </div>
+    <div class="skill">
+      <h2>项目管理</h2>
+      <p>有良好的项目管理和团队协作能力，确保项目按时完成。</p>
+    </div>
+  </section>
+  <section class="project-section">
+    <h2>我的项目</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>项目1</h3>
+        <p>描述项目1的内容和功能。</p>
+      </div>
+      <div class="project-card">
+        <h3>项目2</h3>
+        <p>描述项目2的内容和功能。</p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>版权所有 © 2023 我的个人主页</p>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.3/dist/particles.min.js"></script>
+    <script>
+        particlesJS.load('particles-js', 'https://cdn.jsdelivr.net/npm/particles.js@2.0.3/examples/js/particles.json', function() {
+            console.log('particles.js loaded');
+        });
+    </script>
+</body>
+</html>
